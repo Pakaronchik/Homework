@@ -1,0 +1,125 @@
+*{
+    box-sizing: border-box;
+}
+#title{
+    margin-right: 5%;
+}
+.homework {
+    display: inline-block;
+    border: 2px solid;
+    border-radius: 5px;
+    background-color: rgb(185, 185, 185);
+    width: auto;
+    min-width: 100px;
+    margin-top: 2%;
+}
+
+/* .homework label:hover{
+    background-color: aliceblue;
+} */
+
+#cheating{
+    margin-top: 2%;
+    display: inline-block;
+    border: 2px solid;
+    width: auto;
+    border-radius: 5px;
+}
+
+
+#cheating a{
+    text-decoration: none;
+    padding: 10px;
+}
+
+#cheating a:visited{
+    color:black
+}
+
+#gdz{
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: auto;
+    border-left: none;
+    border-right: none;
+    border-bottom: 2px solid;
+    border-top: none;
+    text-align: center;
+    background-color: rgb(221, 227, 233);
+}
+
+#gdz{
+    text-align: center ;
+}
+
+
+
+.homework label{
+    margin-right: 10px;
+
+}
+
+#monday{
+    background-color: rgba(253, 251, 247, 1.0);
+}
+#tuesday{
+    background-color: rgba(255, 218, 185, 1.0);
+}
+#wednesday{
+    background-color: rgba(227, 244, 236, 1.0);
+}
+#thursday{
+    background-color: rgba(230, 230, 250, 1.0);
+}
+#friday{
+    background-color: rgba(161, 202, 241, 1.0);
+}
+
+#reset_button{
+
+    position: fixed;
+    right: 2%;
+    top: 2%;
+    font-size: 15px;
+    margin-left: 2%;
+
+}
+
+
+
+.noselect{
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+.day_name{
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: auto;
+    border-left: none;
+    border-right: none;
+    border-bottom: 2px solid;
+    border-top: none;
+    text-align: center;
+}
+
+#title_monday{
+    background-color:rgba(240, 235, 222, 1.0)
+}
+#title_tuesday{
+    background-color: rgba(255, 198, 150, 1.0);
+}
+#title_wednesday{
+    background-color: rgba(215, 255, 230, 1.0);
+}
+#title_thursday{
+    background-color: rgba(205, 205, 248, 1.0);
+}
+#title_friday{
+    background-color: rgba(135, 185, 232, 1.0);
+}
+
